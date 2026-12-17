@@ -4,6 +4,8 @@ Look at a chest X-ray and say if the patient has pneumonia. The project compares
 
 School project from my MSc at Epitech (2025). We were a team of four and each of us built our own models before comparing them. This repository has mine.
 
+The [report](docs/REPORT.pdf) was written by the whole team. Its scores come from the final models we chose together, so they are not the same as the ones below.
+
 > This is a student project, not a medical tool.
 
 ## Results
@@ -84,4 +86,5 @@ classic.py     KNN and SVM
 networks.py    MLP and CNN
 train.py       train a model and test it
 predict.py     try a model on one image
+docs/          team report and results chart
 ```
