@@ -1,0 +1,10 @@
+tensorflow==2.19.0
+keras==3.16.0
+scikit-learn==1.6.1
+scikit-image==0.25.2
+imbalanced-learn==0.13.0
+opencv-python-headless==4.11.0.86
+pandas==2.2.3
+matplotlib==3.10.0
+pillow==11.1.0
+scipy==1.15.1
